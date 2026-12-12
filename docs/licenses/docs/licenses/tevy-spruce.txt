@@ -1,0 +1,51 @@
+[1] Norway Spruce, free CC0 3D model | tevy — tevy.dev
+https://tevy.dev/models/norway-spruce
+
+Norway Spruce, free CC0 3D model | tevy
+
+![Norway Spruce, 3D model preview](https://tevy.dev/models/norway-spruce/v1/preview.webp) 
+
+# Norway Spruce
+
+Mature roadside Norway spruce, about 20 m tall, with drooping branchlets and needle spray cards.
+
+Triangles
+
+41,432
+
+Size
+
+4.5 MB
+
+LODs
+
+3
+
+License
+
+CC0 1.0
+
+Dimensions
+
+9.99 × 20.59 × 9.08 m
+
+Wind
+
+Sway and flutter data for a wind shader, see the docs
+
+Version
+
+v1, 2026-10-26
+
+## Download
+
+- LOD0 41,432 tris · 4.5 MB GLB
+- LOD1 14,282 tris · 1.8 MB GLB
+- LOD2 2,520 tris · 496 KB GLB
+
+## Use it
+
+- Pinned v1, never changes`https://tevy.dev/models/norway-spruce/v1/lod0.glb`
+- Latest, follows new versions`https://tevy.dev/models/norway-spruce/lod0.glb`
+
+All assets are CC0 1.0.
