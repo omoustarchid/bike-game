@@ -1,0 +1,47 @@
+[1] Granite Boulder, free CC0 3D model | tevy — tevy.dev
+https://tevy.dev/models/granite-boulder
+
+Granite Boulder, free CC0 3D model | tevy
+
+![Granite Boulder, 3D model preview](https://tevy.dev/models/granite-boulder/v1/preview.webp) 
+
+# Granite Boulder
+
+Weathered roadside granite boulder, about 1.6 m across, with rounded joint faces, spalled corners and an open crack, lichen on its sides and moss on top. Origin at ground level; about 0.2 m sits below the ground line.
+
+Triangles
+
+8,500
+
+Size
+
+1.4 MB
+
+LODs
+
+3
+
+License
+
+CC0 1.0
+
+Dimensions
+
+1.56 × 0.99 × 1.06 m
+
+Version
+
+v1, 2026-10-26
+
+## Download
+
+- LOD0 8,500 tris · 1.4 MB GLB
+- LOD1 2,300 tris · 418 KB GLB
+- LOD2 350 tris · 149 KB GLB
+
+## Use it
+
+- Pinned v1, never changes`https://tevy.dev/models/granite-boulder/v1/lod0.glb`
+- Latest, follows new versions`https://tevy.dev/models/granite-boulder/lod0.glb`
+
+All assets are CC0 1.0.
