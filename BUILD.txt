@@ -1,0 +1,5 @@
+Ridge Slice - downhill mountain bike prototype
+Two pages, each one self-contained file, no network requests at runtime:
+  index.html  flat skin, 0.54 MB - the build he is playing
+  real.html   realism proof, ~1.9 MB - real bike (CC0 tevy.dev LOD1), 2K sky panorama, PBR + shadows
+Open either in a phone browser. Levels: 1 = ridge, 2 = gully; next level unlocks from the finish card.
