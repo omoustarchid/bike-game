@@ -1,0 +1,28 @@
+[1] Free CC0 HDR skies | tevy — tevy.dev
+https://tevy.dev/skies
+
+Free CC0 HDR skies | tevy
+
+# Skies
+
+Every sky is a CC0 HDR panorama that lights your scene and serves as its background.
+
+## All skies
+
+- ![Altocumulus Sunset, sky panorama preview](https://tevy.dev/skies/altocumulus-sunset/v1/preview.webp) Altocumulus Sunset 2K HDR · 234 KB
+- ![Clear Noon, sky panorama preview](https://tevy.dev/skies/clear-noon/v1/preview.webp) Clear Noon 2K HDR · 41 KB
+- ![Cumulus Towers, sky panorama preview](https://tevy.dev/skies/cumulus-towers/v1/preview.webp) Cumulus Towers 2K HDR · 82 KB
+- ![Desert Haze, sky panorama preview](https://tevy.dev/skies/desert-haze/v1/preview.webp) Desert Haze 2K HDR · 53 KB
+- ![Dusk, sky panorama preview](https://tevy.dev/skies/dusk/v1/preview.webp) Dusk 2K HDR · 95 KB
+- ![Golden Hour, sky panorama preview](https://tevy.dev/skies/golden-hour/v1/preview.webp) Golden Hour 2K HDR · 118 KB
+- ![Milky Way Night, sky panorama preview](https://tevy.dev/skies/milky-way-night/v1/preview.webp) Milky Way Night 2K HDR · 145 KB
+- ![Moonlit Night, sky panorama preview](https://tevy.dev/skies/moonlit-night/v1/preview.webp) Moonlit Night 2K HDR · 71 KB
+- ![Morning Fog, sky panorama preview](https://tevy.dev/skies/morning-fog/v1/preview.webp) Morning Fog 2K HDR · 40 KB
+- ![Northern Lights, sky panorama preview](https://tevy.dev/skies/northern-lights/v1/preview.webp) Northern Lights 2K HDR · 224 KB
+- ![Overcast, sky panorama preview](https://tevy.dev/skies/overcast/v1/preview.webp) Overcast 2K HDR · 82 KB
+- ![Scattered Cumulus, sky panorama preview](https://tevy.dev/skies/scattered-cumulus/v1/preview.webp) Scattered Cumulus 2K HDR · 126 KB
+- ![Snowy Overcast, sky panorama preview](https://tevy.dev/skies/snowy-overcast/v1/preview.webp) Snowy Overcast 2K HDR · 58 KB
+- ![Storm Clouds, sky panorama preview](https://tevy.dev/skies/storm-clouds/v1/preview.webp) Storm Clouds 2K HDR · 63 KB
+- ![Winter Sun, sky panorama preview](https://tevy.dev/skies/winter-sun/v1/preview.webp) Winter Sun 2K HDR · 85 KB
+
+All assets are CC0 1.0.
