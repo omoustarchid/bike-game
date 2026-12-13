@@ -1,0 +1,58 @@
+[1] Free CC0 PBR materials | tevy — tevy.dev
+https://tevy.dev/materials
+
+Free CC0 PBR materials | tevy
+
+# Materials
+
+Every material is a seamless CC0 PBR texture set in compressed KTX2, sized to real-world meters.
+
+## All materials
+
+- ![Worn Asphalt, material preview](https://tevy.dev/materials/asphalt/v1/preview.webp) Worn Asphalt 4 m · 2K · 5.6 MB
+- ![Green Runoff Turf, material preview](https://tevy.dev/materials/astroturf-runoff/v1/preview.webp) Green Runoff Turf 2 m · 2K · 5.6 MB
+- ![Barnacle-Crusted Metal, material preview](https://tevy.dev/materials/barnacle-metal/v1/preview.webp) Barnacle-Crusted Metal 1 m · 2K · 5.3 MB
+- ![Weathered Boardwalk, material preview](https://tevy.dev/materials/boardwalk-planks/v1/preview.webp) Weathered Boardwalk 2 m · 2K · 5.2 MB
+- ![White Ceramic Tiles, material preview](https://tevy.dev/materials/ceramic-tiles/v1/preview.webp) White Ceramic Tiles 1.2 m · 2K · 2.6 MB
+- ![Steel Checker Plate, material preview](https://tevy.dev/materials/checker-plate/v1/preview.webp) Steel Checker Plate 1 m · 2K · 5.4 MB
+- ![Clay Roof Tiles, material preview](https://tevy.dev/materials/clay-roof-tiles/v1/preview.webp) Clay Roof Tiles 2 m · 2K · 5.3 MB
+- ![Cobblestone Paving, material preview](https://tevy.dev/materials/cobblestone/v1/preview.webp) Cobblestone Paving 2 m · 2K · 5.1 MB
+- ![Galvanized Corrugated Sheet, material preview](https://tevy.dev/materials/corrugated-metal/v1/preview.webp) Galvanized Corrugated Sheet 1 m · 2K · 5.4 MB
+- ![Desert Sand, material preview](https://tevy.dev/materials/desert-sand/v1/preview.webp) Desert Sand 4 m · 2K · 5.6 MB
+- ![Forest Gravel Road, material preview](https://tevy.dev/materials/dirt-road/v1/preview.webp) Forest Gravel Road 4 m · 2K · 5.7 MB
+- ![Fairway Grass, material preview](https://tevy.dev/materials/fairway-grass/v1/preview.webp) Fairway Grass 4 m · 2K · 5.4 MB
+- ![Falu Red Board Siding, material preview](https://tevy.dev/materials/falu-red-boards/v1/preview.webp) Falu Red Board Siding 2 m · 2K · 4.8 MB
+- ![Spruce Forest Floor, material preview](https://tevy.dev/materials/forest-floor/v1/preview.webp) Spruce Forest Floor 2 m · 2K · 5.7 MB
+- ![Frosted Meadow Grass, material preview](https://tevy.dev/materials/frost-grass/v1/preview.webp) Frosted Meadow Grass 2 m · 2K · 5.7 MB
+- ![Granite Rock Face, material preview](https://tevy.dev/materials/granite-rock/v1/preview.webp) Granite Rock Face 2 m · 2K · 5.3 MB
+- ![Gravel Shoulder, material preview](https://tevy.dev/materials/gravel-shoulder/v1/preview.webp) Gravel Shoulder 2 m · 2K · 5.6 MB
+- ![Gravel Trap, material preview](https://tevy.dev/materials/gravel-trap/v1/preview.webp) Gravel Trap 2 m · 2K · 5.5 MB
+- ![Lake Ice, material preview](https://tevy.dev/materials/ice/v1/preview.webp) Lake Ice 3 m · 2K · 4.7 MB
+- ![Lake Shore Sand, material preview](https://tevy.dev/materials/lake-sand/v1/preview.webp) Lake Shore Sand 2 m · 2K · 5.5 MB
+- ![Meadow Ground, material preview](https://tevy.dev/materials/meadow-ground/v1/preview.webp) Meadow Ground 2 m · 2K · 5.7 MB
+- ![Moss Carpet, material preview](https://tevy.dev/materials/moss-carpet/v1/preview.webp) Moss Carpet 1 m · 2K · 5.5 MB
+- ![Wet Mud, material preview](https://tevy.dev/materials/mud/v1/preview.webp) Wet Mud 2 m · 2K · 5.2 MB
+- ![Oak Floorboards, material preview](https://tevy.dev/materials/oak-floorboards/v1/preview.webp) Oak Floorboards 2 m · 2K · 5.3 MB
+- ![Packed Snow Road, material preview](https://tevy.dev/materials/packed-snow-road/v1/preview.webp) Packed Snow Road 4 m · 2K · 5.5 MB
+- ![Concrete Paving Slabs, material preview](https://tevy.dev/materials/paving-slabs/v1/preview.webp) Concrete Paving Slabs 2 m · 2K · 5.1 MB
+- ![Birch Plywood, material preview](https://tevy.dev/materials/plywood/v1/preview.webp) Birch Plywood 1.22 m · 2K · 4.6 MB
+- ![Putting Green Grass, material preview](https://tevy.dev/materials/putting-green/v1/preview.webp) Putting Green Grass 4 m · 2K · 5.4 MB
+- ![Race Track Asphalt, material preview](https://tevy.dev/materials/race-asphalt/v1/preview.webp) Race Track Asphalt 4 m · 2K · 5.2 MB
+- ![Red Brick Wall, material preview](https://tevy.dev/materials/red-brick/v1/preview.webp) Red Brick Wall 2 m · 2K · 5.7 MB
+- ![Reef Rock, material preview](https://tevy.dev/materials/reef-rock/v1/preview.webp) Reef Rock 2 m · 2K · 5.3 MB
+- ![Roofing Felt, material preview](https://tevy.dev/materials/roofing-felt/v1/preview.webp) Roofing Felt 2 m · 2K · 5.4 MB
+- ![Rubber Gym Flooring, material preview](https://tevy.dev/materials/rubber-gym-floor/v1/preview.webp) Rubber Gym Flooring 2 m · 2K · 5.7 MB
+- ![Rusty Hull Plate, material preview](https://tevy.dev/materials/rusty-hull-plate/v1/preview.webp) Rusty Hull Plate 2 m · 2K · 5.7 MB
+- ![Rusty Painted Metal, material preview](https://tevy.dev/materials/rusty-metal/v1/preview.webp) Rusty Painted Metal 1 m · 2K · 5.6 MB
+- ![Rippled Seabed Sand, material preview](https://tevy.dev/materials/seabed-sand/v1/preview.webp) Rippled Seabed Sand 4 m · 2K · 5.5 MB
+- ![Fresh Snow, material preview](https://tevy.dev/materials/snow/v1/preview.webp) Fresh Snow 2 m · 2K · 5.2 MB
+- ![Hard Court Surface, material preview](https://tevy.dev/materials/tennis-court/v1/preview.webp) Hard Court Surface 2 m · 2K · 5.6 MB
+- ![Trackside Mown Grass, material preview](https://tevy.dev/materials/track-grass/v1/preview.webp) Trackside Mown Grass 4 m · 2K · 5.3 MB
+- ![Weathered Planks, material preview](https://tevy.dev/materials/weathered-planks/v1/preview.webp) Weathered Planks 2 m · 2K · 4.8 MB
+- ![Wet Beach Sand, material preview](https://tevy.dev/materials/wet-sand/v1/preview.webp) Wet Beach Sand 4 m · 2K · 5.6 MB
+- ![Worn White Plaster, material preview](https://tevy.dev/materials/white-plaster/v1/preview.webp) Worn White Plaster 2 m · 2K · 5.5 MB
+- ![Woven Wool Fabric, material preview](https://tevy.dev/materials/wool-fabric/v1/preview.webp) Woven Wool Fabric 0.5 m · 2K · 5.7 MB
+- ![Worn Concrete, material preview](https://tevy.dev/materials/worn-concrete/v1/preview.webp) Worn Concrete 2 m · 2K · 5.3 MB
+- ![Worn Leather, material preview](https://tevy.dev/materials/worn-leather/v1/preview.webp) Worn Leather 0.5 m · 2K · 5.7 MB
+
+All assets are CC0 1.0.
